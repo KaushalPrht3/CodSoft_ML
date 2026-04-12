@@ -1,0 +1,33 @@
+# 🔹 Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# 🔹 Virtual environment
+venv/
+env/
+
+# 🔹 Large datasets (IMPORTANT)
+data/*.csv
+data/
+
+# 🔹 Model files (very large)
+models/*.pkl
+models/
+
+# 🔹 Output files (generated)
+outputs/
+*.png
+
+# 🔹 System files
+.DS_Store
+Thumbs.db
+
+# 🔹 VS Code settings
+.vscode/
+
+# 🔹 Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# 🔹 Logs
+*.log
